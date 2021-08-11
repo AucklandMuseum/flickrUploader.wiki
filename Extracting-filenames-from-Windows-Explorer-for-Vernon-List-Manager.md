@@ -27,9 +27,10 @@ Put this formula in B2:
 =CONCAT("ID\",A1)
 ```
 
-Fill down, copy, and paste as Values (`V`) so you end up with plain text on the clipboard. `ID\` is the [Search Key](https://vcms-help.vernonsystems.com/12.3/13153.html) for the System ID field; this will make the next step much quicker.
+Fill down, copy, and paste as Values (`Ctrl-V`, `V`) so you end up with plain text on the clipboard. `ID\` is the [Search Key](https://vcms-help.vernonsystems.com/12.3/13153.html) for the System ID field; this will make the next step much quicker.
 
 In Vernon, open the List Manager for the Object module, and Paste List quietly (`Ctrl-Shift-V`):
+
 ![Vernon List Manager](https://user-images.githubusercontent.com/12046008/129112685-c736abab-9057-40f2-b0ef-58272caf960f.png)
 
 You've now got a list that you can save and use to refine what to upload to Flickr (by making sure that the records are online, not on loan, and openly licensed).
